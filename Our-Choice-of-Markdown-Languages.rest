@@ -1,9 +1,0 @@
-* AsciiDoc
-* Creole
-* Markdown
-* Mediawiki
-* Org-Mode
-* Pod
-* RDoc
-* Textile
-* reStructuredText
