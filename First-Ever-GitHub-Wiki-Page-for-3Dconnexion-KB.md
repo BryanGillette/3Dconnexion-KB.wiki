@@ -2,7 +2,7 @@ Let me see:
 What might we do with this site?
 <b>Make Lists?</b>
 Trouble Shooting Issues
-Resolutions
+<span style="color: blue;">Resolutions</span>
 Installation Instructions
 Best Use Practices
 Application Specific Problems
