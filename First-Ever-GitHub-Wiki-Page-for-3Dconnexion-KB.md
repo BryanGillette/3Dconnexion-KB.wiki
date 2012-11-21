@@ -60,3 +60,21 @@ _surrounding text with an underscore character should display the text in italic
 * Create
 * A
 * unordered list.
+1 Don't
+1 Forget
+1 To
+1 Leave
+1 A 
+1 Space.
+>Then when you want to quote, lead with an greater than sign.
+> You may get different results when previewing that after saving.  
+> I don't really know.  Maybe.
+> This may not be any quote.  This may be a block quote.
+***
+---
+___
+
+I'm not sure what code does.
+
+x = 100
+print x
