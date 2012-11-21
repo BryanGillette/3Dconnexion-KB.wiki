@@ -10,7 +10,7 @@
 
 ***
 
-#AsciiDoc
+##AsciiDoc
 
 ***
 
@@ -31,3 +31,24 @@ asciidoc(1) comes with a set of configuration files to translate AsciiDoc articl
 
 My AsciiDoc Itch
 DocBook has emerged as the de facto standard Open Source documentation format. But DocBook is a complex language, the markup is difficult to read and even more difficult to write directly — I found I was spending more time typing markup tags, consulting reference manuals and fixing syntax errors, than I was writing the documentation.
+
+***
+***
+## Creole
+***
+[http://www.wikicreole.org/wiki/Home](http://www.wikicreole.org/wiki/Home)
+***
+Creole is a lightweight markup language, aimed at being a common markup language for wikis, enabling and simplifying the transfer of content between different wiki engines. The idea was conceived during a workshop at the 2006 International Symposium on Wikis.[1][2] An EBNF grammar and XML interchange format for Creole have also been published.[3][4] Creole was designed by comparing major wiki engines and using the most common markup for a particular wikitext element. If no commonality was found, the wikitext of the dominant wiki engine MediaWiki was usually chosen.
+On July 4, 2007, Version 1.0 (final) of Creole was released, and a two-year development freeze was implemented to allow time for authors of wiki engines to adopt the new markup. Although development to the standard itself is frozen, discussion in the developer community regarding good practices in wiki markup design and about possible additions and changes for future Creole versions continues.
+As of 2012, adoption of Creole is limited. Many wiki systems offer it as an option, but few use it by default and few wiki websites enable this optional feature.
+***
+
+***
+[http://en.wikipedia.org/wiki/Pidgin](http://en.wikipedia.org/wiki/Pidgin)
+***
+Pidgin
+***
+From Wikipedia, the free encyclopedia
+Not to be confused with the Pigeon bird. For the instant messaging client, see Pidgin (software).
+A pidgin ( /ˈpɪdʒɪn/), or pidgin language, is a simplified language that develops as a means of communication between two or more groups that do not have a language in common. It is most commonly employed in situations such as trade, or where both groups speak languages different from the language of the country in which they reside (but where there is no common language between the groups). Fundamentally, a pidgin is a simplified means of linguistic communication, as it is constructed impromptu, or by convention, between individuals or groups of people. A pidgin is not the native language of any speech community, but is instead learned as a second language.[1][2] A pidgin may be built from words, sounds, or body language from multiple other languages and cultures. Pidgins allow people or a group of people to communicate with each other without having any similarities in language and do not have any rules, as long as both parties are able to understand each other. Pidgins can be changed and do not follow a specific order.[3] Pidgins usually have low prestige with respect to other languages.[4]
+Not all simplified or "broken" forms of a language are pidgins. Each pidgin has its own norms of usage which must be learned for proficiency in the pidgin.[5]
