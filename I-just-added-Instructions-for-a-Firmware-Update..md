@@ -1,0 +1,2 @@
+    It looks like we are going to be able to access of the software that your 3dconnexion devices run on either through a VPN into the Germany Services or by locally with a shared German License.
+![Arm Using a SpaceNavigator](http://www.3dconnexion.com/typo3temp/pics/9ab0ee4887.jpg)
