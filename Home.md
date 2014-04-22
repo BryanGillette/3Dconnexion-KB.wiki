@@ -1,1 +1,1 @@
-Welcome to the 3Dconnexion-KB wiki!
+Welcome to the 3Dconnexion-KB wiki! **Now the Magento Go Wiki.**
